@@ -22,3 +22,5 @@ If you want to read the information in English, scroll down, because the English
 - Variety version: 0.8.12
 - Translation made: 
 - Contact: hhiiri522@gmail.com
+
+The translation isn't ready yet. However, my goal is to publish the translation during the Christmas Holiday 2026-27.
